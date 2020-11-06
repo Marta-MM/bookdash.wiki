@@ -1,0 +1,2 @@
+### Importance of considering gender issues when approaching data and data visualisation
+Male should *not* be the 'default' option, this attitude limits data accessibility, applicability, and generalizability. 
