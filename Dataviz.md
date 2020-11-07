@@ -1,2 +1,9 @@
+tradeoff between having a large amount of information and knowing what to do with it 
+PEIR (personal environmental impact report)
+YFD (your flowing data): "to make personal data understandable to nonprofessional" ("Beautiful Data", Segaran and Hammerbacher, 2009).
+color schemes and other visual cues significantly help to convey the message behind the data representation.
+
 ### Importance of considering gender issues when approaching data and data visualisation
+"Users" are not all white man from a medium-high socioeconomic background, in a USA setting. 
 Male should *not* be the 'default' option, this attitude limits data accessibility, applicability, and generalizability. 
+As thoroughly described and argued by Caroline Criado Perez ("Invisible Women", 2019), taking gender data into account in (city/transport/local plan) planning requires changes and solutions that have a ripple effect with broader consequences on the general society.
