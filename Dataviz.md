@@ -2,6 +2,10 @@ tradeoff between having a large amount of information and knowing what to do wit
 PEIR (personal environmental impact report)
 YFD (your flowing data): "to make personal data understandable to nonprofessional" ("Beautiful Data", Segaran and Hammerbacher, 2009).
 color schemes and other visual cues significantly help to convey the message behind the data representation.
+When collecting data through a form, it is crucial to tailor the form itself to the specific population it refers to (for example, using bigger font for older people).
+it is also crucial to design for _accurate_ data collection and maximise data quality. 
+test everything!
+different concerns with observational vs experimental data
 
 ### Importance of considering gender issues when approaching data and data visualisation
 "Users" are not all white man from a medium-high socioeconomic background, in a USA setting. 
