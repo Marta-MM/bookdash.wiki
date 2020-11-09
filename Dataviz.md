@@ -6,6 +6,7 @@ When collecting data through a form, it is crucial to tailor the form itself to 
 it is also crucial to design for _accurate_ data collection and maximise data quality. 
 test everything!
 different concerns with observational vs experimental data
+dataviz can, and should, help "data finds data" processes (see "Beautiful Data"). 
 
 ### Importance of considering gender issues when approaching data and data visualisation
 "Users" are not all white man from a medium-high socioeconomic background, in a USA setting. 
