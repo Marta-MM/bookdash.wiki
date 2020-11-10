@@ -1,3 +1,4 @@
+In a sea of data, data visualisation represents a time-constrained activity which offers options to represent data analysis, making users/people aware of the different options they have. Dataviz can be considered an *informed list of possibilities* that empowers people instead of overwhelming them.
 tradeoff between having a large amount of information and knowing what to do with it 
 PEIR (personal environmental impact report)
 YFD (your flowing data): "to make personal data understandable to nonprofessional" ("Beautiful Data", Segaran and Hammerbacher, 2009).
@@ -9,6 +10,13 @@ different concerns with observational vs experimental data
 dataviz can, and should, help "data finds data" processes (see "Beautiful Data"). 
 
 ### Importance of considering gender issues when approaching data and data visualisation
-"Users" are not all white man from a medium-high socioeconomic background, in a USA setting. 
+"Users" are not all white men from a medium-high socioeconomic background, in a USA setting. 
 Male should *not* be the 'default' option, this attitude limits data accessibility, applicability, and generalizability. 
 As thoroughly described and argued by Caroline Criado Perez ("Invisible Women", 2019), taking gender data into account in (city/transport/local plan) planning requires changes and solutions that have a ripple effect with broader consequences on the general society.
+
+### Data accessibility
+How do you qualify what you produce in terms of data visualisation?
+
+### Possible negative effects of data collection?
+### Sense.us case study
+"Our goal was to realize the potential lbeauty of data by fostering collective data analysis".
