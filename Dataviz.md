@@ -1,3 +1,7 @@
+### choosing the right visual representations for the data and task at hand
+### Anscombe's quartet
+### visual analysis as individual/social process
+
 In a sea of data, data visualisation represents a time-constrained activity which offers options to represent data analysis, making users/people aware of the different options they have. Dataviz can be considered an *informed list of possibilities* that empowers people instead of overwhelming them.
 tradeoff between having a large amount of information and knowing what to do with it 
 PEIR (personal environmental impact report)
@@ -18,5 +22,5 @@ As thoroughly described and argued by Caroline Criado Perez ("Invisible Women", 
 How do you qualify what you produce in terms of data visualisation?
 
 ### Possible negative effects of data collection?
-### Sense.us case study
-"Our goal was to realize the potential lbeauty of data by fostering collective data analysis".
+### Sense.us case study <!--does anyone know more about them?-->
+"Our goal was to realize the potential beauty of data by fostering collective data analysis".
